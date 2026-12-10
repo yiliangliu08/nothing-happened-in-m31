@@ -1418,6 +1418,14 @@
         "id": "c8f1-2a44-9e70-61b3",
         "description": "**While a Model with this Special Rule is within 6\" of another Model with this Special Rule, the Controlling Player may add 2 to Repair Rolls made for that Model.**\n\nModels with the Vehicle Type in an Army using the Armoured Spearhead Primary Detachment gain this Special Rule.",
         "hidden": false
+      },
+      {
+        "name": "Ambush Killers",
+        "id": "c151-c1c9-7726-4283",
+        "description": "Some warriors rely on speed and surprise to overwhelm their foes, killing with precise strikes before their enemy even realises they are under attack.\n\nDuring any Player Turn in which a Model with this Special Rule moved into Base Contact with an enemy Model when making a Set-up Move, Melee Weapons that Model has gain the Impact (A) and Precision (5+) Special Rules.",
+        "hidden": false,
+        "page": 43,
+        "publicationId": "735e-b5bd-42dc-4281"
       }
     ],
     "sharedSelectionEntries": [
