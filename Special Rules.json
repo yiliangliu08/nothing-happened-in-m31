@@ -1302,6 +1302,18 @@
         "id": "cdb4-49d4-88d7-a2c6",
         "description": "**Enemy Units in Combat with a Unit with this Special Rule must pass a Willpower Check before having an Aftermath option selected for them.**\n\n\nIf a Combat includes any Models with this Special Rule, the Controlling Player may choose that the Opposing Player must make a Willpower Check for each of their Units in the selected Combat, before selecting any Aftermath option for the Unit. If the Willpower Check is passed, the Player may select an Aftermath option as normal. If the Willpower Check is failed, the Player must select Hold. Note that is a Unit contains any Models with the Routed status, a Willpower Check must still be made for that Unit. If the Check is passed, the Unit must Fall Back and if the Check is failed the Unit must Hold, but the Models retain the Routed Status, regardless of the result.",
         "hidden": false
+      },
+      {
+        "name": "Ambush Killers",
+        "id": "6b75-3e63-6d78-4a30",
+        "description": "During any Player Turn in which a Model with this Special Rule moved into Base Contact with an enemy Model when making a Set-up Move, Melee Weapons that Model has gain the Impact (A) and Precision (5+) Special Rules.",
+        "hidden": false
+      },
+      {
+        "name": "Seeker Hunt",
+        "id": "97f4-8bc8-ac60-409e",
+        "description": "**When a Mortis Seeker Unit is selected to fill a Command Force Organisation Slot, the Player may choose to add one Seeker Hunt Auxiliary Detachment to the Army instead of the options available in the Crusade Force Organisation Chart.**\n\n\nThe Seeker Hunt Auxiliary Detachment consists of two Elites Slots (1 Prime) which may only be used to select Seeker Elite Units, and one Fast Attack Slot which may only be used to select Storm Eagle Units.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [

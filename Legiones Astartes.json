@@ -442,6 +442,15 @@
         "categoryLinks": [{"name": "Command", "id": "a44b-4a66-359d-fb3f", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       },
       {
+        "name": "Mortis Seeker",
+        "id": "9748-531c-dc6e-4ec9",
+        "hidden": false,
+        "import": true,
+        "targetId": "6f7d-f36c-85da-4dbe",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Command", "id": "b0e3-8e19-57be-48fb", "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
+      },
+      {
         "name": "Tactical Squad",
         "id": "e7dd-3f2d-ab65-9c65",
         "hidden": false,
@@ -528,6 +537,23 @@
             "type": "set-primary",
             "value": "5c0d-4d49-44e2-0a99",
             "conditions": [{"childId": "74f4-a9d0-a2be-b4bd", "field": "forces", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Seeker Elite",
+        "id": "6bac-f9e9-356a-4f18",
+        "hidden": false,
+        "import": true,
+        "targetId": "e127-7484-526e-4d37",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Elites", "id": "8141-77f8-9b02-48d7", "primary": true, "targetId": "5d5e-958f-e388-50b5"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9781-7025-fbbf-4bbd",
+            "conditions": [{"childId": "6b3b-5308-02d8-4d57", "field": "forces", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       },
@@ -986,7 +1012,15 @@
         "import": true,
         "targetId": "0816-621f-d49d-558c",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Fast Attack", "id": "598d-3354-d6c6-ce72", "primary": true, "targetId": "cf96-8891-3f9a-8921"}]
+        "categoryLinks": [{"name": "Fast Attack", "id": "598d-3354-d6c6-ce72", "primary": true, "targetId": "cf96-8891-3f9a-8921"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "fd3a-87bd-664f-4c4a",
+            "conditions": [{"childId": "6b3b-5308-02d8-4d57", "field": "forces", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
       },
       {
         "name": "Fire Raptor",
@@ -1605,10 +1639,7 @@
         "targetId": "a4ad-1b49-0303-59b3",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Legiones Thallaxes", "id": "3151-9f0f-ba68-55a4", "primary": true, "targetId": "6f78-9e60-4884-63d2"}],
-        "modifiers": [
-          {"affects": "self.entries.recursive", "field": "category", "type": "remove", "value": "e76a-e22d-9fc4-dc1f"},
-          {"field": "category", "type": "add", "value": "8685-ffdf-e073-4267"}
-        ]
+        "modifiers": [{"affects": "self.entries.recursive", "field": "category", "type": "remove", "value": "e76a-e22d-9fc4-dc1f"}, {"field": "category", "type": "add", "value": "8685-ffdf-e073-4267"}]
       },
       {
         "name": "Mounted Forge Lord",
@@ -31532,10 +31563,7 @@
                     "comment": "Pack Thegn",
                     "type": "and",
                     "conditions": [{"childId": "2a84-8986-b83f-6ba8", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"comment": "Pack Thegn", "field": "253c-d694-4695-c89e", "type": "increment", "value": 1},
-                      {"comment": "Pack Thegn", "field": "024e-bdb1-7982-25a0", "type": "increment", "value": 1}
-                    ]
+                    "modifiers": [{"comment": "Pack Thegn", "field": "253c-d694-4695-c89e", "type": "increment", "value": 1}, {"comment": "Pack Thegn", "field": "024e-bdb1-7982-25a0", "type": "increment", "value": 1}]
                   },
                   {
                     "comment": "Combat Veterans",
@@ -37329,6 +37357,292 @@
                       }
                     ]
                   }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mortis Seeker",
+        "id": "6f7d-f36c-85da-4dbe",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 15,
+        "type": "unit",
+        "categoryLinks": [{"name": "Seeker Hunt", "id": "b028-e420-311c-4657", "primary": false, "targetId": "648f-5926-1bb4-4394"}],
+        "costs": [
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 90},
+          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "3a3b-9e9a-5c92-4cac",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [{"name": "Prime Benefits", "id": "74b0-f0f8-1e52-4d34", "hidden": false, "import": true, "targetId": "a396-b846-c263-6767", "type": "selectionEntryGroup"}]
+          },
+          {"name": "Oath(s) of Moment", "id": "1623-3147-7d40-40c2", "hidden": true, "import": true, "targetId": "fd0c-8569-5b52-0ce8", "type": "selectionEntryGroup"},
+          {
+            "name": "Mutable Tactics",
+            "id": "2478-0928-5db3-41c3",
+            "hidden": true,
+            "import": true,
+            "targetId": "aa11-a886-4820-2984",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "3256-29e9-1d7a-12a7",
+                    "field": "forces",
+                    "includeChildSelections": true,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "[Allegiance]", "id": "7d5e-1236-ffff-4f10", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
+          {"name": "[Legiones Astartes]", "id": "3026-284d-4b6d-4019", "hidden": false, "targetId": "641c-ca0a-7093-4525", "type": "profile"},
+          {
+            "name": "Infiltrate (X)",
+            "id": "8eca-7fe5-afcf-48ef",
+            "comment": "9",
+            "hidden": false,
+            "targetId": "f330-254e-1a98-798a",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Infiltrate (9)"}]
+          },
+          {"name": "Ambush Killers", "id": "d8af-4119-1707-487a", "hidden": false, "targetId": "6b75-3e63-6d78-4a30", "type": "rule"},
+          {"name": "Seeker Hunt", "id": "3a8f-198f-4fda-4650", "hidden": false, "targetId": "97f4-8bc8-ac60-409e", "type": "rule"},
+          {
+            "name": "Doomed Heroics (X)",
+            "id": "bd87-16f7-8ab1-4e80",
+            "hidden": true,
+            "targetId": "aea9-7451-7b2c-5b40",
+            "type": "rule",
+            "modifiers": [
+              {"arg": "X", "field": "name", "type": "replace", "value": 3},
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "4ec2-4dab-205b-36a2",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c195-9a6a-a56b-4634",
+                    "field": "forces",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Mortis Seeker",
+            "id": "80bb-d543-5125-4900",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [
+              {"name": "Infantry Model Type", "id": "996e-fb31-6923-4990", "primary": false, "targetId": "594d-fa82-13cb-a345"},
+              {"name": "Specialist Model Sub-Type", "id": "9ac3-e426-0c93-4b9f", "primary": false, "targetId": "af7d-af64-6b7d-da9d"},
+              {"name": "Skirmish Model Sub-Type", "id": "3fe6-9797-7a12-484f", "primary": false, "targetId": "d2d6-5a84-672b-2833"}
+            ],
+            "constraints": [
+              {"id": "465b-e401-0a4d-4806", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "eb8d-a0a7-eb23-460b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Frag grenades",
+                "id": "65c4-97bd-da50-4889",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 6,
+                "targetId": "60e4-ca33-2e68-9afc",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "91b6-2e2f-0fff-40b6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ca73-7efd-3aa2-4d7c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Krak grenades",
+                "id": "0e1d-a50d-afa0-47c7",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 5,
+                "targetId": "fa20-82bc-c7de-9e97",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "ad18-74c5-7f35-404d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e1a0-57f4-396e-495e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Bolt pistol",
+                "id": "b67e-52c0-2b61-4f7c",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "targetId": "2942-f783-d627-33c5",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6741-aad4-0450-46a4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1b88-167d-1369-43d7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Melta bombs",
+                "id": "a47c-c823-f73b-4f85",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 7,
+                "targetId": "2eb4-687e-a515-ee3d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "c8fe-04b8-f811-42e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+              },
+              {
+                "name": "Legion Specific Upgrade",
+                "id": "e1ce-56e3-8e80-43ec",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 8,
+                "targetId": "ef74-faa7-0d36-762b",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Prosperine Arcana",
+                "id": "3878-4600-d388-4fe9",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 9,
+                "targetId": "eafe-beb3-8d27-ec50",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Mortis Seeker",
+                "id": "d433-b121-dae2-4faa",
+                "hidden": false,
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {"name": "Type", "$text": "Infantry (Specialist, Skirmish)", "typeId": "50fc-9241-d4a2-045b"},
+                  {"name": "M", "$text": "7", "typeId": "a106-a779-d272-5e93"},
+                  {"name": "WS", "$text": "5", "typeId": "253c-d694-4695-c89e"},
+                  {"name": "BS", "$text": "6", "typeId": "0cd5-b269-e3bc-028b"},
+                  {"name": "S", "$text": "4", "typeId": "498f-dce1-59fd-d8d7"},
+                  {"name": "T", "$text": "4", "typeId": "3120-8275-e537-ecd2"},
+                  {"name": "W", "$text": "3", "typeId": "f5cc-79a3-d302-cc1d"},
+                  {"name": "I", "$text": "5", "typeId": "af9d-7db8-dc95-71c1"},
+                  {"name": "A", "$text": "3", "typeId": "024e-bdb1-7982-25a0"},
+                  {"name": "LD", "$text": "8", "typeId": "02ad-ebe6-86e7-9fd6"},
+                  {"name": "CL", "$text": "8", "typeId": "9cd1-0e7c-2cd6-5f2f"},
+                  {"name": "WP", "$text": "8", "typeId": "f714-1726-37d3-44df"},
+                  {"name": "IN", "$text": "8", "typeId": "29c5-925d-5b1d-1e77"},
+                  {"name": "SAV", "$text": "2+", "typeId": "03bd-4ecb-351d-143b"},
+                  {"name": "INV", "$text": "5+", "typeId": "a951-a772-7ce0-0b64"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "May exchange power dagger for:",
+                "id": "58d8-a60b-6c32-4360",
+                "defaultSelectionEntryId": "c07c-8e9e-3f92-41ef",
+                "hidden": false,
+                "sortIndex": 1,
+                "constraints": [
+                  {"id": "f26e-e7a7-e489-46d6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5ddc-b40b-21b8-4c8c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Power dagger", "id": "c07c-8e9e-3f92-41ef", "hidden": false, "import": true, "targetId": "d8d4-f400-7730-792a", "type": "selectionEntry"},
+                  {
+                    "name": "Power sword",
+                    "id": "bd9f-cb05-9e70-4f6c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "59a9-57c1-fff9-ca75",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Power axe",
+                    "id": "0eca-459e-d77b-4ba4",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4861-b77a-620c-f0d6",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Power maul",
+                    "id": "c24a-cc6c-88ac-4ccb",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c4fa-659d-bf4b-bad1",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Power lance",
+                    "id": "c8fb-31f7-7db1-47d0",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "f56f-c410-b47c-58d9",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  }
+                ]
+              },
+              {
+                "name": "May exchange kraken bolter for:",
+                "id": "c8f9-35c1-1ef8-4a4f",
+                "defaultSelectionEntryId": "cb46-0296-3c46-46c4",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [
+                  {"id": "d0e7-9e12-0bb9-4426", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9fd1-95bb-acc5-4c33", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Kraken bolter", "id": "cb46-0296-3c46-46c4", "hidden": false, "import": true, "targetId": "38d9-2a64-e231-07a9", "type": "selectionEntry"},
+                  {"name": "Legion Combi-weapons", "id": "95a4-b062-7ca1-4e6e", "hidden": false, "import": true, "targetId": "f335-622e-6b0a-6b08", "type": "selectionEntryGroup"}
                 ]
               }
             ]
@@ -46771,6 +47085,1475 @@
                   },
                   {
                     "field": "9a34-5a7e-0ca1-7498",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seeker Elite",
+        "id": "e127-7484-526e-4d37",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 27,
+        "type": "unit",
+        "costs": [
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 39},
+          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "1030-1fab-d573-4241",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 8,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [{"name": "Prime Benefits", "id": "8b71-c30d-4253-42af", "hidden": false, "import": true, "targetId": "a396-b846-c263-6767", "type": "selectionEntryGroup"}]
+          },
+          {
+            "name": "Frag grenades",
+            "id": "80a8-1d83-c8a8-44fa",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "60e4-ca33-2e68-9afc",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "a78e-b5b0-592e-4aed", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "933a-7cae-bd8a-4ccd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Krak grenades",
+            "id": "5295-8b82-7aed-4992",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "fa20-82bc-c7de-9e97",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "86f4-1cf1-7156-44d0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9983-5480-7037-4f5b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {"name": "Prosperine Arcana", "id": "8f5f-0871-6833-4a8a", "hidden": false, "import": true, "targetId": "eafe-beb3-8d27-ec50", "type": "selectionEntryGroup"},
+          {"name": "Cult Arcana", "id": "fbd7-3f3c-aefe-4c1b", "hidden": true, "import": true, "targetId": "1799-d9ae-6aa7-4ff0", "type": "selectionEntry"},
+          {
+            "name": "Mutable Tactics",
+            "id": "2d33-5f29-3802-45fa",
+            "hidden": true,
+            "import": true,
+            "sortIndex": 7,
+            "targetId": "aa11-a886-4820-2984",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "3256-29e9-1d7a-12a7",
+                    "field": "forces",
+                    "includeChildSelections": true,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Oath(s) of Moment",
+            "id": "be7d-9b17-1450-4a41",
+            "hidden": true,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "fd0c-8569-5b52-0ce8",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "[Allegiance]", "id": "23fd-a68d-cfbc-4197", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
+          {"name": "[Legiones Astartes]", "id": "5fa8-9f50-50ba-4eba", "hidden": false, "targetId": "641c-ca0a-7093-4525", "type": "profile"},
+          {
+            "name": "Infiltrate (X)",
+            "id": "1144-0d7c-7bdc-49a4",
+            "comment": "0",
+            "hidden": false,
+            "targetId": "f330-254e-1a98-798a",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Infiltrate (9)"}]
+          },
+          {
+            "name": "Doomed Heroics (X)",
+            "id": "4583-5a9a-af8a-4465",
+            "hidden": true,
+            "targetId": "aea9-7451-7b2c-5b40",
+            "type": "rule",
+            "modifiers": [
+              {"arg": "X", "field": "name", "type": "replace", "value": 3},
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "4ec2-4dab-205b-36a2",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c195-9a6a-a56b-4634",
+                    "field": "forces",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Ambush Killers", "id": "dd88-eb5d-048a-4887", "hidden": false, "targetId": "6b75-3e63-6d78-4a30", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [{"childId": "2e50-319d-ae62-a50c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Seeker",
+            "id": "fb5f-9ae2-51ea-44bd",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "model",
+            "categoryLinks": [
+              {"name": "Infantry Model Type", "id": "9483-88cd-6279-4d20", "primary": false, "targetId": "594d-fa82-13cb-a345"},
+              {"name": "Skirmish Model Sub-Type", "id": "30b8-ba88-1284-4c87", "primary": false, "targetId": "d2d6-5a84-672b-2833"}
+            ],
+            "constraints": [
+              {"id": "c0fa-6fb3-bd43-43c8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "010f-8f89-0f4d-470e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+            ],
+            "costs": [
+              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 24},
+              {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
+              {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0}
+            ],
+            "entryLinks": [
+              {
+                "name": "Power dagger",
+                "id": "86fc-9ba8-c10d-45b5",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "d8d4-f400-7730-792a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "837f-2b4d-e5bf-40c4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7b64-1b60-0a9b-4826", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Legion Equipment",
+                "id": "58cc-c6cc-e23d-4d43",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 4,
+                "targetId": "0e69-ccf1-cde7-acaf",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {"id": "fbaf-aa34-9cf2-4d47", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "9a2d-3f30-f672-4898", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 2}
+                ]
+              },
+              {
+                "name": "Shattered Legion Armoury Selection",
+                "id": "923c-0851-283e-4d1f",
+                "hidden": true,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "31b5-9fab-39ba-b1ab",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "3256-29e9-1d7a-12a7",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Bolt pistol",
+                "id": "7809-ef92-00db-49b8",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "2942-f783-d627-33c5",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "34d5-38c8-53bf-466a", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4291-8784-1317-4b5f", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "4d86-d6e9-8bca-0ad5",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                            ]
+                          }
+                        ],
+                        "conditions": [
+                          {"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "field": "34d5-38c8-53bf-466a",
+                    "type": "set",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "4d86-d6e9-8bca-0ad5",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                            ]
+                          }
+                        ],
+                        "conditions": [
+                          {"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "field": "4291-8784-1317-4b5f",
+                    "type": "set",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "4d86-d6e9-8bca-0ad5",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                            ]
+                          }
+                        ],
+                        "conditions": [
+                          {"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons of Desperation",
+                "id": "d4a0-1413-0b95-4db8",
+                "hidden": true,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "e1d9-d2ce-e0fe-4f54",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  },
+                  {"field": "name", "join": " - ", "type": "append", "value": "Bolt pistol"}
+                ]
+              },
+              {
+                "name": "Augury scanner",
+                "id": "93e0-59ad-eb06-4c55",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 10,
+                "targetId": "fede-99f5-4c76-4659",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b860-fc4e-7608-43e1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "4635-5a71-9a2b-4e94", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 1}
+                ],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Seeker",
+                "id": "d3e5-a322-6855-46ba",
+                "hidden": false,
+                "noindex": true,
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {"name": "Type", "$text": "Infantry (Skirmish)", "typeId": "50fc-9241-d4a2-045b"},
+                  {"name": "M", "$text": "7", "typeId": "a106-a779-d272-5e93"},
+                  {"name": "WS", "$text": "4", "typeId": "253c-d694-4695-c89e"},
+                  {"name": "BS", "$text": "5", "typeId": "0cd5-b269-e3bc-028b"},
+                  {"name": "S", "$text": "4", "typeId": "498f-dce1-59fd-d8d7"},
+                  {"name": "T", "$text": "4", "typeId": "3120-8275-e537-ecd2"},
+                  {"name": "W", "$text": "2", "typeId": "f5cc-79a3-d302-cc1d"},
+                  {"name": "I", "$text": "4", "typeId": "af9d-7db8-dc95-71c1"},
+                  {"name": "A", "$text": "2", "typeId": "024e-bdb1-7982-25a0"},
+                  {"name": "LD", "$text": "7", "typeId": "02ad-ebe6-86e7-9fd6"},
+                  {"name": "CL", "$text": "8", "typeId": "9cd1-0e7c-2cd6-5f2f"},
+                  {"name": "WP", "$text": "7", "typeId": "f714-1726-37d3-44df"},
+                  {"name": "IN", "$text": "7", "typeId": "29c5-925d-5b1d-1e77"},
+                  {"name": "SAV", "$text": "3+", "typeId": "03bd-4ecb-351d-143b"},
+                  {"name": "INV", "$text": "-", "typeId": "a951-a772-7ce0-0b64"}
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans",
+                    "type": "and",
+                    "conditions": [{"childId": "8cf8-9be5-91d6-c96d", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
+                    "modifiers": [
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "increment", "value": 1},
+                      {"field": "9cd1-0e7c-2cd6-5f2f", "type": "increment", "value": 1},
+                      {"field": "f714-1726-37d3-44df", "type": "increment", "value": 1},
+                      {"field": "29c5-925d-5b1d-1e77", "type": "increment", "value": 1},
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "ceil", "value": 10},
+                      {"field": "9cd1-0e7c-2cd6-5f2f", "type": "ceil", "value": 10},
+                      {"field": "f714-1726-37d3-44df", "type": "ceil", "value": 10},
+                      {"field": "29c5-925d-5b1d-1e77", "type": "ceil", "value": 10}
+                    ]
+                  },
+                  {
+                    "comment": "The Flesh is Weak",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e5d8-4df8-c3ce-ecd5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"arg": "Infantry", "field": "50fc-9241-d4a2-045b", "type": "replace", "value": "Automata"}]
+                  },
+                  {
+                    "comment": "Clone",
+                    "type": "and",
+                    "conditions": [{"childId": "1abc-c093-9e5a-d142", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
+                    "modifiers": [
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "decrement", "value": 1},
+                      {"field": "f714-1726-37d3-44df", "type": "decrement", "value": 1},
+                      {"field": "29c5-925d-5b1d-1e77", "type": "decrement", "value": 1},
+                      {"field": "9cd1-0e7c-2cd6-5f2f", "type": "decrement", "value": 1}
+                    ]
+                  },
+                  {
+                    "comment": "Aberrant",
+                    "type": "and",
+                    "conditions": [{"childId": "b395-6603-4965-11f5", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
+                    "modifiers": [
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "decrement", "value": 1},
+                      {"field": "f714-1726-37d3-44df", "type": "decrement", "value": 1},
+                      {"field": "29c5-925d-5b1d-1e77", "type": "decrement", "value": 1},
+                      {"field": "9cd1-0e7c-2cd6-5f2f", "type": "decrement", "value": 1},
+                      {"field": "498f-dce1-59fd-d8d7", "type": "increment", "value": 1},
+                      {"field": "024e-bdb1-7982-25a0", "type": "increment", "value": 1}
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "comment": "TS - Cult Arcana",
+                    "field": "f714-1726-37d3-44df",
+                    "type": "increment",
+                    "value": 1,
+                    "conditions": [{"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "May exchange kraken bolter for:",
+                "id": "e75c-1f7f-347d-4222",
+                "defaultSelectionEntryId": "84bf-37c9-dc81-4ce5",
+                "hidden": false,
+                "sortIndex": 3,
+                "constraints": [
+                  {"id": "bb06-fd4c-1050-4c0e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3471-c19a-da62-49e9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Kraken bolter", "id": "84bf-37c9-dc81-4ce5", "hidden": false, "import": true, "targetId": "38d9-2a64-e231-07a9", "type": "selectionEntry"},
+                  {"name": "Legion Combi-weapons", "id": "e1da-f566-b994-49c8", "hidden": false, "import": true, "targetId": "f335-622e-6b0a-6b08", "type": "selectionEntryGroup"},
+                  {
+                    "name": "Banestrike bolter",
+                    "id": "6216-c533-bea7-43e6",
+                    "hidden": true,
+                    "import": true,
+                    "targetId": "69de-4883-efd2-b876",
+                    "type": "selectionEntry",
+                    "modifiers": [
+                      {
+                        "comment": "SH Only",
+                        "field": "hidden",
+                        "type": "set",
+                        "value": false,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                  {
+                                    "childId": "59b9-6955-2307-aa98",
+                                    "field": "selections",
+                                    "includeChildForces": true,
+                                    "includeChildSelections": true,
+                                    "scope": "roster",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "bd13-7b89-7edf-23d9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                  {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "ac06-fcec-b634-5bd9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Kraken bolter w/ bayonet",
+                    "id": "3e63-0da9-a026-4283",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Kraken bolter",
+                        "id": "6875-9845-ed24-4f58",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "38d9-2a64-e231-07a9",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "cdf4-11de-027b-4403", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "fd6e-e252-9e47-4d92", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Bayonet",
+                        "id": "c323-db3e-ed2c-4b47",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "3484-1bd3-cb74-7abe",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "ced2-1b61-a55c-4864", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "d42e-ef35-6a09-4bfb", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      }
+                    ],
+                    "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 1}]
+                  },
+                  {
+                    "name": "Kraken bolter w/ chain bayonet",
+                    "id": "249b-586e-30fe-40af",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Kraken bolter",
+                        "id": "6beb-afe3-4966-4991",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "38d9-2a64-e231-07a9",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "aef0-957f-b2c5-4e0e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "e372-0287-020b-4f0e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Chain bayonet",
+                        "id": "3902-0715-d176-4e96",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "e410-d998-bd3e-c0ea",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "ff72-e7eb-6da0-4c06", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "8bb8-94a3-c454-45fd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      }
+                    ],
+                    "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 2}]
+                  }
+                ]
+              },
+              {
+                "name": "May exchange bolt pistol for:",
+                "id": "fc46-88e3-b76f-4c4f",
+                "defaultSelectionEntryId": "3ea9-dd5d-6a4c-41c9",
+                "hidden": true,
+                "sortIndex": 2,
+                "constraints": [
+                  {"id": "2a44-4fb7-cde1-4bbf", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "27c6-16b2-980a-4ee4", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Bolt pistol",
+                    "id": "3ea9-dd5d-6a4c-41c9",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "2942-f783-d627-33c5",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "65b0-65f2-4258-493c", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "modifiers": [
+                      {
+                        "field": "65b0-65f2-4258-493c",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "childId": "4d86-d6e9-8bca-0ad5",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Shrapnel pistol",
+                    "id": "d2b0-6c64-722b-4af1",
+                    "hidden": true,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "d735-44bc-116a-be41",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 2}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": false,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                  {
+                                    "childId": "4061-bc47-ebca-dc39",
+                                    "field": "selections",
+                                    "includeChildForces": true,
+                                    "includeChildSelections": true,
+                                    "scope": "roster",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "1d11-e616-eb66-a6ce", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                  {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Asphyx pistol",
+                    "id": "27d7-091c-87d9-4fcc",
+                    "hidden": true,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "d293-df49-e8c3-f3bf",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 2}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": false,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                  {
+                                    "childId": "4eec-9111-7656-2023",
+                                    "field": "selections",
+                                    "includeChildForces": true,
+                                    "includeChildSelections": true,
+                                    "scope": "roster",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "f16b-151d-008f-72e0", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                  {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                              {
+                                "childId": "4061-bc47-ebca-dc39",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          },
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {"childId": "1d11-e616-eb66-a6ce", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                              {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                            ]
+                          },
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                              {
+                                "childId": "4eec-9111-7656-2023",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          },
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {"childId": "f16b-151d-008f-72e0", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                              {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                            ]
+                          }
+                        ],
+                        "conditions": [
+                          {"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "field": "2a44-4fb7-cde1-4bbf",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  },
+                  {
+                    "field": "27c6-16b2-980a-4ee4",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Seeker Sergeant",
+            "id": "a526-e9eb-5982-43db",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [
+              {"name": "Sergeant Model Sub-Type", "id": "9ab2-5e08-b4de-4bed", "primary": false, "targetId": "8045-89a4-76d4-fcef"},
+              {"name": "Infantry Model Type", "id": "a453-7015-7175-4903", "primary": false, "targetId": "594d-fa82-13cb-a345"},
+              {"name": "Skirmish Model Sub-Type", "id": "5a9f-7ccf-5802-48f4", "primary": false, "targetId": "d2d6-5a84-672b-2833"}
+            ],
+            "constraints": [
+              {"id": "21fd-976d-7fd5-468d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1046-2e63-1ced-49ac", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Power dagger",
+                "id": "4584-72ab-4a8b-4c8d",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "d8d4-f400-7730-792a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2e9e-50b0-4747-4a18", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5a58-811c-4557-449b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Melta bombs",
+                "id": "db18-9db0-d668-442e",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 4,
+                "targetId": "2eb4-687e-a515-ee3d",
+                "type": "selectionEntry",
+                "constraints": [{"id": "86d0-0570-ca6b-4481", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 10}]
+              },
+              {
+                "name": "Legion Specific Upgrade",
+                "id": "117b-211c-875d-4e6b",
+                "hidden": false,
+                "import": true,
+                "targetId": "ef74-faa7-0d36-762b",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Shattered Legion Armoury Selection",
+                "id": "c443-bf3a-cd84-402a",
+                "hidden": true,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "31b5-9fab-39ba-b1ab",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "3256-29e9-1d7a-12a7",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Weapons of Desperation",
+                "id": "3c32-ff2b-5ca9-4312",
+                "hidden": true,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "e1d9-d2ce-e0fe-4f54",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  },
+                  {"field": "name", "join": " - ", "type": "append", "value": "Bolt pistol"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "add",
+                "value": "5a95-e564-96b2-8dc9",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "4c06-aa1a-eea4-3b54",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "2c90-1d52-7075-59d3", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Seeker Sergeant",
+                "id": "37a2-eb47-15ec-402b",
+                "hidden": false,
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {"name": "Type", "$text": "Infantry (Sergeant, Skirmish)", "typeId": "50fc-9241-d4a2-045b"},
+                  {"name": "M", "$text": "7", "typeId": "a106-a779-d272-5e93"},
+                  {"name": "WS", "$text": "4", "typeId": "253c-d694-4695-c89e"},
+                  {"name": "BS", "$text": "5", "typeId": "0cd5-b269-e3bc-028b"},
+                  {"name": "S", "$text": "4", "typeId": "498f-dce1-59fd-d8d7"},
+                  {"name": "T", "$text": "4", "typeId": "3120-8275-e537-ecd2"},
+                  {"name": "W", "$text": "2", "typeId": "f5cc-79a3-d302-cc1d"},
+                  {"name": "I", "$text": "4", "typeId": "af9d-7db8-dc95-71c1"},
+                  {"name": "A", "$text": "3", "typeId": "024e-bdb1-7982-25a0"},
+                  {"name": "LD", "$text": "8", "typeId": "02ad-ebe6-86e7-9fd6"},
+                  {"name": "CL", "$text": "8", "typeId": "9cd1-0e7c-2cd6-5f2f"},
+                  {"name": "WP", "$text": "7", "typeId": "f714-1726-37d3-44df"},
+                  {"name": "IN", "$text": "7", "typeId": "29c5-925d-5b1d-1e77"},
+                  {"name": "SAV", "$text": "3+", "typeId": "03bd-4ecb-351d-143b"},
+                  {"name": "INV", "$text": "-", "typeId": "a951-a772-7ce0-0b64"}
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans",
+                    "type": "and",
+                    "conditions": [{"childId": "8cf8-9be5-91d6-c96d", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
+                    "modifiers": [
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "increment", "value": 1},
+                      {"field": "9cd1-0e7c-2cd6-5f2f", "type": "increment", "value": 1},
+                      {"field": "f714-1726-37d3-44df", "type": "increment", "value": 1},
+                      {"field": "29c5-925d-5b1d-1e77", "type": "increment", "value": 1},
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "ceil", "value": 10},
+                      {"field": "9cd1-0e7c-2cd6-5f2f", "type": "ceil", "value": 10},
+                      {"field": "f714-1726-37d3-44df", "type": "ceil", "value": 10},
+                      {"field": "29c5-925d-5b1d-1e77", "type": "ceil", "value": 10}
+                    ]
+                  },
+                  {
+                    "comment": "Master Sergeant",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2c90-1d52-7075-59d3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "253c-d694-4695-c89e", "type": "increment", "value": 1},
+                      {"field": "024e-bdb1-7982-25a0", "type": "increment", "value": 1},
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "increment", "value": 1},
+                      {"arg": "Sergeant", "field": "50fc-9241-d4a2-045b", "type": "replace", "value": "Sergeant, Champion"}
+                    ]
+                  },
+                  {
+                    "comment": "The Flesh is Weak",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e5d8-4df8-c3ce-ecd5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"arg": "Infantry", "field": "50fc-9241-d4a2-045b", "type": "replace", "value": "Automata"}]
+                  },
+                  {
+                    "comment": "Petty Warlord",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c06-aa1a-eea4-3b54",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "253c-d694-4695-c89e", "type": "increment", "value": 1},
+                      {"field": "024e-bdb1-7982-25a0", "type": "increment", "value": 1},
+                      {"field": "02ad-ebe6-86e7-9fd6", "type": "increment", "value": 1},
+                      {"arg": "Sergeant", "field": "50fc-9241-d4a2-045b", "type": "replace", "value": "Sergeant, Champion"}
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "comment": "TS - Cult Arcana",
+                    "field": "f714-1726-37d3-44df",
+                    "type": "increment",
+                    "value": 1,
+                    "conditions": [{"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "May exchange kraken bolter for:",
+                "id": "9f18-b92e-3be7-4c61",
+                "defaultSelectionEntryId": "208a-7f4b-8713-4f2f",
+                "hidden": false,
+                "sortIndex": 3,
+                "constraints": [
+                  {"id": "0847-d64c-ba76-4a70", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d7dd-0805-4f9d-4132", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Kraken bolter",
+                    "id": "208a-7f4b-8713-4f2f",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "38d9-2a64-e231-07a9",
+                    "type": "selectionEntry"
+                  },
+                  {
+                    "name": "Legion Combi-weapons",
+                    "id": "5762-20d3-5639-4a09",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "f335-622e-6b0a-6b08",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Banestrike bolter",
+                    "id": "0c43-98fc-77f3-4007",
+                    "hidden": true,
+                    "import": true,
+                    "targetId": "69de-4883-efd2-b876",
+                    "type": "selectionEntry",
+                    "modifiers": [
+                      {
+                        "comment": "SH Only",
+                        "field": "hidden",
+                        "type": "set",
+                        "value": false,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                  {
+                                    "childId": "59b9-6955-2307-aa98",
+                                    "field": "selections",
+                                    "includeChildForces": true,
+                                    "includeChildSelections": true,
+                                    "scope": "roster",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "bd13-7b89-7edf-23d9", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                  {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "ac06-fcec-b634-5bd9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Kraken bolter w/ bayonet",
+                    "id": "8a06-9334-918b-438d",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Kraken bolter",
+                        "id": "4ac1-6e34-1955-47b0",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "38d9-2a64-e231-07a9",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "0f18-93a8-e4df-4220", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "14cb-0b7d-cbe8-4a4b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Bayonet",
+                        "id": "ff7d-4f9c-ef2a-417e",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "3484-1bd3-cb74-7abe",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "afbf-d603-a9bf-44ce", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "b18e-77ab-1e54-4c8f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      }
+                    ],
+                    "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 1}]
+                  },
+                  {
+                    "name": "Kraken bolter w/ chain bayonet",
+                    "id": "d587-697b-4302-47ba",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Kraken bolter",
+                        "id": "afe3-04e9-81ee-4810",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "38d9-2a64-e231-07a9",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "5ff3-7dc2-2470-4238", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "5d40-2ffe-ec36-4e8e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Chain bayonet",
+                        "id": "da1d-5941-ab76-4e01",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "e410-d998-bd3e-c0ea",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "2e57-0ead-9f3e-42c9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "14bd-e64c-c9cc-49e6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ]
+                      }
+                    ],
+                    "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 2}]
+                  }
+                ]
+              },
+              {
+                "name": "May exchange bolt pistol for:",
+                "id": "6aa2-9063-b0c1-479b",
+                "defaultSelectionEntryId": "9a94-f91f-dfb8-47e8",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [
+                  {"id": "cb15-90cc-8f11-4aab", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d5b1-1776-66fb-4053", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Bolt pistol",
+                    "id": "9a94-f91f-dfb8-47e8",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "2942-f783-d627-33c5",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "4ddb-60d9-683c-4c17", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "modifiers": [
+                      {
+                        "field": "4ddb-60d9-683c-4c17",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "childId": "4d86-d6e9-8bca-0ad5",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Disintegrator pistol",
+                    "id": "8bc7-c493-fe40-4613",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "32d1-2c70-882f-9467",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "64cc-1446-4e8c-4ef6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "modifiers": [{"field": "9893-c379-920b-8982", "type": "set", "value": 5}]
+                  },
+                  {
+                    "name": "Legion Pistols",
+                    "id": "ef2b-8293-355f-4856",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "4041-7fad-77cd-f9cf",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Shrapnel pistol",
+                    "id": "7af5-5e66-d9c6-40b9",
+                    "hidden": true,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "d735-44bc-116a-be41",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 2}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": false,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                  {
+                                    "childId": "4061-bc47-ebca-dc39",
+                                    "field": "selections",
+                                    "includeChildForces": true,
+                                    "includeChildSelections": true,
+                                    "scope": "roster",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "1d11-e616-eb66-a6ce", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                  {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Asphyx pistol",
+                    "id": "8a9a-8647-efed-4dfc",
+                    "hidden": true,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "d293-df49-e8c3-f3bf",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 2}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": false,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                                  {
+                                    "childId": "4eec-9111-7656-2023",
+                                    "field": "selections",
+                                    "includeChildForces": true,
+                                    "includeChildSelections": true,
+                                    "scope": "roster",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {"childId": "f16b-151d-008f-72e0", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "atLeast", "value": 1},
+                                  {"childId": "3256-29e9-1d7a-12a7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                                ]
+                              }
+                            ],
+                            "conditions": [{"childId": "2496-21e2-1870-e9b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  },
+                  {
+                    "field": "cb15-90cc-8f11-4aab",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [
+                      {
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "c195-9a6a-a56b-4634", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  },
+                  {
+                    "field": "d5b1-1776-66fb-4053",
                     "type": "set",
                     "value": 0,
                     "conditions": [
@@ -70574,17 +72357,13 @@
                         "field": "d4a1-605b-851f-39fb",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "notInstanceOf", "value": 1}
-                        ]
+                        "conditions": [{"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "notInstanceOf", "value": 1}]
                       },
                       {
                         "field": "cd13-9a46-03c5-b4f8",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "notInstanceOf", "value": 1}
-                        ]
+                        "conditions": [{"childId": "21c0-18db-03dd-ae07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "notInstanceOf", "value": 1}]
                       }
                     ]
                   },
@@ -113212,7 +114991,14 @@
             ]
           }
         ],
-        "rules": [{"name": "Decurion Magna", "id": "1580-1005-922e-2a0e", "description": "A Model with this upgrade has an Incursor pattern command array", "hidden": false}]
+        "rules": [
+          {
+            "name": "Decurion Magna",
+            "id": "1580-1005-922e-2a0e",
+            "description": "A Model with this upgrade has an Incursor pattern command array",
+            "hidden": false
+          }
+        ]
       },
       {
         "name": "Spartan Prometheus Command Tank",
@@ -119077,9 +120863,7 @@
                         "conditions": [{"childId": "ac06-fcec-b634-5bd9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
                       }
                     ],
-                    "conditions": [
-                      {"childId": "e734-034b-8652-ffca", "field": "selections", "includeChildSelections": true, "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}
-                    ]
+                    "conditions": [{"childId": "e734-034b-8652-ffca", "field": "selections", "includeChildSelections": true, "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
                   }
                 ]
               }
@@ -121479,11 +123263,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "00f5-a974-fd19-84e5", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "5642-bbe6-9f57-b93c", "type": "set", "value": 1},
-                      {"field": "f66e-a76d-75c1-f425", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "5642-bbe6-9f57-b93c", "type": "set", "value": 1}, {"field": "f66e-a76d-75c1-f425", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121521,11 +123301,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "ae44-4fec-1519-7aba", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "aa06-c449-e18e-5165", "type": "set", "value": 1},
-                      {"field": "62bb-1b03-1287-7b93", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "aa06-c449-e18e-5165", "type": "set", "value": 1}, {"field": "62bb-1b03-1287-7b93", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121563,11 +123339,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "0320-4ca9-6d7c-8d3c", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "3545-a6d8-67ff-17ed", "type": "set", "value": 1},
-                      {"field": "33f1-ad2f-d279-3c30", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "3545-a6d8-67ff-17ed", "type": "set", "value": 1}, {"field": "33f1-ad2f-d279-3c30", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121605,11 +123377,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "64ea-1dd9-765b-1a3c", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "4939-45e9-8447-7c49", "type": "set", "value": 1},
-                      {"field": "2fa1-5ff8-e6d0-62f9", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "4939-45e9-8447-7c49", "type": "set", "value": 1}, {"field": "2fa1-5ff8-e6d0-62f9", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121647,11 +123415,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "1d11-e616-eb66-a6ce", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "2e02-22db-6cf6-8657", "type": "set", "value": 1},
-                      {"field": "1bd0-fc33-936b-f5e5", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "2e02-22db-6cf6-8657", "type": "set", "value": 1}, {"field": "1bd0-fc33-936b-f5e5", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121689,11 +123453,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "e404-e8a8-a085-686d", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "dfb8-46ea-db9d-bf16", "type": "set", "value": 1},
-                      {"field": "1cca-dbcc-4943-7a23", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "dfb8-46ea-db9d-bf16", "type": "set", "value": 1}, {"field": "1cca-dbcc-4943-7a23", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121731,11 +123491,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "f555-f686-a2d1-2f39", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "39e3-cf6a-c116-cba7", "type": "set", "value": 1},
-                      {"field": "019c-5bcc-c2a9-e2e3", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "39e3-cf6a-c116-cba7", "type": "set", "value": 1}, {"field": "019c-5bcc-c2a9-e2e3", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121773,11 +123529,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "5908-fbe0-934a-6137", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "aa4f-4a6d-0551-fc31", "type": "set", "value": 1},
-                      {"field": "bf77-217a-c5bf-5582", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "aa4f-4a6d-0551-fc31", "type": "set", "value": 1}, {"field": "bf77-217a-c5bf-5582", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121815,11 +123567,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "5436-0292-e25f-0724", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "d652-9ca5-fc0e-b6c0", "type": "set", "value": 1},
-                      {"field": "0661-0cd5-bd65-b9fe", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "d652-9ca5-fc0e-b6c0", "type": "set", "value": 1}, {"field": "0661-0cd5-bd65-b9fe", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121857,11 +123605,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "ac5c-235d-214a-b519", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "0fea-27da-e901-9e68", "type": "set", "value": 1},
-                      {"field": "05d8-a9dc-edf2-0d0c", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "0fea-27da-e901-9e68", "type": "set", "value": 1}, {"field": "05d8-a9dc-edf2-0d0c", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121899,11 +123643,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "b643-acdd-80a2-6a5e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "5406-e9eb-20ae-5cb9", "type": "set", "value": 1},
-                      {"field": "4a23-5708-969a-e762", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "5406-e9eb-20ae-5cb9", "type": "set", "value": 1}, {"field": "4a23-5708-969a-e762", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121941,11 +123681,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "bd13-7b89-7edf-23d9", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "088c-8eed-b398-6786", "type": "set", "value": 1},
-                      {"field": "adea-2ddd-9eaa-744f", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "088c-8eed-b398-6786", "type": "set", "value": 1}, {"field": "adea-2ddd-9eaa-744f", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -121983,11 +123719,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "d56f-9f02-0f4f-13ed", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "0ef8-24c8-9221-b5be", "type": "set", "value": 1},
-                      {"field": "c8a4-3a15-5d57-f0ad", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "0ef8-24c8-9221-b5be", "type": "set", "value": 1}, {"field": "c8a4-3a15-5d57-f0ad", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -122025,11 +123757,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "f16b-151d-008f-72e0", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "94f2-20c2-3047-40e7", "type": "set", "value": 1},
-                      {"field": "aff9-a672-9ea5-36cf", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "94f2-20c2-3047-40e7", "type": "set", "value": 1}, {"field": "aff9-a672-9ea5-36cf", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -122067,11 +123795,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "10b7-7510-b40d-3ef0", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "04bd-afa6-c06e-69d2", "type": "set", "value": 1},
-                      {"field": "10c2-246b-5060-5081", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "04bd-afa6-c06e-69d2", "type": "set", "value": 1}, {"field": "10c2-246b-5060-5081", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -122109,11 +123833,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "389a-09a0-f4bb-92ae", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "1e38-b593-e38a-78ce", "type": "set", "value": 1},
-                      {"field": "b7c2-e456-323a-631e", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "1e38-b593-e38a-78ce", "type": "set", "value": 1}, {"field": "b7c2-e456-323a-631e", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -122151,11 +123871,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "a885-8f19-2f49-9c0d", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "fe30-dcbf-4df7-772d", "type": "set", "value": 1},
-                      {"field": "eef8-746b-2f48-119d", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "fe30-dcbf-4df7-772d", "type": "set", "value": 1}, {"field": "eef8-746b-2f48-119d", "type": "set", "value": 1}]
                   }
                 ]
               },
@@ -122193,11 +123909,7 @@
                   {
                     "type": "and",
                     "conditions": [{"childId": "ad72-2b78-509c-286d", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
-                    "modifiers": [
-                      {"field": "hidden", "type": "set", "value": false},
-                      {"field": "10df-00c4-7975-23f8", "type": "set", "value": 1},
-                      {"field": "01dc-94e1-4475-04e5", "type": "set", "value": 1}
-                    ]
+                    "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "10df-00c4-7975-23f8", "type": "set", "value": 1}, {"field": "01dc-94e1-4475-04e5", "type": "set", "value": 1}]
                   }
                 ]
               }
@@ -124352,9 +126064,7 @@
                     "field": "hidden",
                     "type": "set",
                     "value": false,
-                    "conditions": [
-                      {"childId": "1429-f03a-e8a5-478c", "field": "selections", "includeChildSelections": true, "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}
-                    ]
+                    "conditions": [{"childId": "1429-f03a-e8a5-478c", "field": "selections", "includeChildSelections": true, "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
                   }
                 ],
                 "selectionEntries": [
@@ -128178,11 +129888,7 @@
                     ]
                   }
                 ],
-                "modifiers": [
-                  {"field": "hidden", "type": "set", "value": false},
-                  {"field": "349a-3fc8-d74f-f81f", "type": "set", "value": 1},
-                  {"field": "035e-ae16-ab5f-1ce1", "type": "set", "value": 1}
-                ]
+                "modifiers": [{"field": "hidden", "type": "set", "value": false}, {"field": "349a-3fc8-d74f-f81f", "type": "set", "value": 1}, {"field": "035e-ae16-ab5f-1ce1", "type": "set", "value": 1}]
               }
             ]
           }
@@ -129873,7 +131579,10 @@
                 "type": "set",
                 "value": 0,
                 "conditionGroups": [
-                  {"type": "or", "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]}
+                  {
+                    "type": "or",
+                    "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               },
               {
@@ -129908,7 +131617,10 @@
                 "type": "set",
                 "value": 0,
                 "conditionGroups": [
-                  {"type": "or", "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]}
+                  {
+                    "type": "or",
+                    "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               }
             ]
@@ -129929,7 +131641,10 @@
                 "type": "set",
                 "value": 0,
                 "conditionGroups": [
-                  {"type": "or", "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]}
+                  {
+                    "type": "or",
+                    "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               }
             ]
@@ -129950,7 +131665,10 @@
                 "type": "set",
                 "value": 0,
                 "conditionGroups": [
-                  {"type": "or", "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]}
+                  {
+                    "type": "or",
+                    "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               }
             ]
@@ -130113,7 +131831,10 @@
                 "type": "set",
                 "value": 5,
                 "conditionGroups": [
-                  {"type": "or", "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]}
+                  {
+                    "type": "or",
+                    "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               },
               {
@@ -130186,7 +131907,10 @@
                 "type": "set",
                 "value": 5,
                 "conditionGroups": [
-                  {"type": "or", "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]}
+                  {
+                    "type": "or",
+                    "conditions": [{"childId": "647c-faca-3c98-c203", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
                 ]
               },
               {
