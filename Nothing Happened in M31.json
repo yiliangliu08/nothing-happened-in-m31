@@ -70993,7 +70993,7 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
-                    "value": 1
+                    "value": 2
                   }
                 ],
                 "modifiers": [
@@ -71179,7 +71179,7 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
-                    "value": 1
+                    "value": 0
                   }
                 ],
                 "modifiers": [
@@ -71196,6 +71196,22 @@
                         "shared": true,
                         "type": "equalTo",
                         "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "9e8c-63b6-a15a-cd4f",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "equalTo",
+                        "value": 0
                       }
                     ]
                   }
@@ -71756,7 +71772,7 @@
                 "characteristics": [
                   {
                     "name": "Detachment Composition",
-                    "$text": "1 Elites (1 Prime)\n1 Troops\n1 Fast Attack\nElites must be Seeker Elite units\nFast Attack must be Storm Eagle units",
+                    "$text": "2 Elites (1 Prime)\n1 Fast Attack\nElites must be Seeker Elite units\nFast Attack must be Storm Eagle units",
                     "typeId": "ec3f-877b-f887-18b2"
                   }
                 ]
