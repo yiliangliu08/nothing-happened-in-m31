@@ -2490,6 +2490,11 @@
         "name": "Fast Attack - Storm Eagle Only",
         "id": "d821-f272-f30c-4515",
         "hidden": false
+      },
+      {
+        "name": "High Command - Rogue Trader Primus only",
+        "id": "2340-07f2-e282-4168",
+        "hidden": false
       }
     ],
     "costTypes": [
@@ -2602,6 +2607,12 @@
         "defaultCostLimit": -1,
         "hidden": true,
         "modifiers": []
+      },
+      {
+        "name": "Rogue Trader Detachment",
+        "id": "8b1f-4291-0bba-4da0",
+        "defaultCostLimit": -1,
+        "hidden": true
       }
     ],
     "entryLinks": [
@@ -2751,6 +2762,16 @@
             "includeChildForces": true,
             "includeChildSelections": true,
             "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "1086-d777-a760-4652",
+            "field": "8b1f-4291-0bba-4da0",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
             "shared": true,
             "type": "max",
             "value": 1
@@ -120491,6 +120512,435 @@
                   {
                     "name": "Detachment Composition",
                     "$text": "1 Command\n2 Troops\n1 Fast Attack\n1 Heavy Assault\nSlots in this detachment may only be filled with Units from the Daemons of Slaanesh Army list\nCommand Units do not grant additional Auxiliary Detachments",
+                    "typeId": "ec3f-877b-f887-18b2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Primary - Rogue Trader",
+            "id": "f541-ba31-5e0c-4699",
+            "hidden": true,
+            "sortIndex": 3,
+            "categoryLinks": [
+              {
+                "name": "High Command - Rogue Trader Primus only",
+                "id": "07dd-031e-8400-40db",
+                "hidden": false,
+                "targetId": "2340-07f2-e282-4168",
+                "constraints": [
+                  {
+                    "id": "f0a2-9568-3e64-402f",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Prime High Command",
+                "id": "a4ce-4833-18e0-4f2c",
+                "hidden": false,
+                "targetId": "3568-ad75-b452-3137",
+                "constraints": [
+                  {
+                    "id": "3b5e-79b4-b4f2-4704",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Command",
+                "id": "9080-2bfa-88d0-4794",
+                "hidden": false,
+                "targetId": "6dbf-654a-f06f-2d69",
+                "constraints": [
+                  {
+                    "id": "9362-48fc-7db9-4548",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 3
+                  }
+                ]
+              },
+              {
+                "name": "Prime Command",
+                "id": "1435-f75f-ccce-4826",
+                "hidden": false,
+                "targetId": "c85c-2963-658f-1bb9",
+                "tracked": true,
+                "constraints": [
+                  {
+                    "id": "97b8-c85e-3cb9-453b",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Retinue",
+                "id": "7df5-0a54-118d-4842",
+                "hidden": false,
+                "targetId": "a38e-50ff-310f-f19e",
+                "constraints": [
+                  {
+                    "id": "198f-892e-5461-4119",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Prime Retinue",
+                "id": "7745-2d2e-71a2-4d6d",
+                "hidden": false,
+                "targetId": "c66b-ef39-b20f-725b",
+                "constraints": [
+                  {
+                    "id": "43ee-57ba-1840-47cf",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Transport",
+                "id": "db70-fdc1-0740-4763",
+                "hidden": false,
+                "targetId": "d162-4711-5d60-0a48",
+                "constraints": [
+                  {
+                    "id": "af5b-2460-2a87-4c10",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "name": "Prime Transport",
+                "id": "d53c-d73e-9cf5-4e9f",
+                "hidden": false,
+                "targetId": "fc27-1a48-84ae-aa7b",
+                "constraints": [
+                  {
+                    "id": "de2f-fb4d-3993-4c78",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 0
+                  }
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 0,
+                "categoryLinks": []
+              },
+              {
+                "name": "Asset Point(s)",
+                "typeId": "57e3-1031-7d4d-5ae3",
+                "value": 0
+              },
+              {
+                "name": "Reaction Point(s)",
+                "typeId": "c9ba-097e-c47f-ecc2",
+                "value": 0
+              },
+              {
+                "name": "Rogue Trader Detachment",
+                "typeId": "8b1f-4291-0bba-4da0",
+                "value": 1
+              },
+              {
+                "name": "Primary Detachment Choice(s)",
+                "typeId": "7a1c-44e0-9f2b-8d03",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "comment": "Visible when Rogue Trader is the primary catalogue",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "cc8c-121a-23fc-4aec",
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "cc8c-121a-23fc-4aec",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Primary - Rogue Trader",
+                "id": "dd30-6c2a-81d3-4057",
+                "hidden": false,
+                "typeId": "7c4f-ca47-b489-3125",
+                "typeName": "Detachment Description",
+                "characteristics": [
+                  {
+                    "name": "Detachment Composition",
+                    "$text": "1 High Command\n3 Command (1 Prime)\n1 Retinue\n2 Transport\nHigh Command must be a Rogue Trader Primus.\nOther slots may be filled by Rogue Trader Lineage units or by units from another Army List using Imperial Warrant.\nIf this Detachment is not the Primary Detachment, no unit in it may be of the same Faction as the Primary Detachment.\nWhen taken as an additional Detachment, its units' points are not included in the Allied Detachment points total. It cannot be taken when the Primary Detachment is from the Questoris Familia or the Legio Custodes Army List.",
+                    "typeId": "ec3f-877b-f887-18b2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rogue Trader Detachment",
+            "id": "8e4e-fc45-0530-48a0",
+            "hidden": false,
+            "sortIndex": 4,
+            "categoryLinks": [
+              {
+                "name": "High Command - Rogue Trader Primus only",
+                "id": "ccc7-9d65-ea6b-476c",
+                "hidden": false,
+                "targetId": "2340-07f2-e282-4168",
+                "constraints": [
+                  {
+                    "id": "f704-513a-9b88-4ef2",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Prime High Command",
+                "id": "5d4b-542a-60b1-4e31",
+                "hidden": false,
+                "targetId": "3568-ad75-b452-3137",
+                "constraints": [
+                  {
+                    "id": "f9ee-f970-a468-40b3",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Command",
+                "id": "0b2a-045f-cff1-4d5b",
+                "hidden": false,
+                "targetId": "6dbf-654a-f06f-2d69",
+                "constraints": [
+                  {
+                    "id": "1a1e-ad9b-4f7b-4a8b",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 3
+                  }
+                ]
+              },
+              {
+                "name": "Prime Command",
+                "id": "3058-6460-43c9-40c6",
+                "hidden": false,
+                "targetId": "c85c-2963-658f-1bb9",
+                "tracked": true,
+                "constraints": [
+                  {
+                    "id": "6260-291b-1b97-464d",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Retinue",
+                "id": "64fc-f55e-8c46-4acf",
+                "hidden": false,
+                "targetId": "a38e-50ff-310f-f19e",
+                "constraints": [
+                  {
+                    "id": "eda7-a7b3-0efc-4a31",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Prime Retinue",
+                "id": "6b53-93e6-e8f3-4d02",
+                "hidden": false,
+                "targetId": "c66b-ef39-b20f-725b",
+                "constraints": [
+                  {
+                    "id": "316d-256b-b7a5-4a6a",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Transport",
+                "id": "c7f0-6e6b-1a67-4ea5",
+                "hidden": false,
+                "targetId": "d162-4711-5d60-0a48",
+                "constraints": [
+                  {
+                    "id": "18dc-e33d-e7a4-478f",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "name": "Prime Transport",
+                "id": "d1ff-160d-ca2c-4ab9",
+                "hidden": false,
+                "targetId": "fc27-1a48-84ae-aa7b",
+                "constraints": [
+                  {
+                    "id": "e3f2-c348-5b4f-4c37",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 0
+                  }
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 0,
+                "categoryLinks": []
+              },
+              {
+                "name": "Asset Point(s)",
+                "typeId": "57e3-1031-7d4d-5ae3",
+                "value": 0
+              },
+              {
+                "name": "Reaction Point(s)",
+                "typeId": "c9ba-097e-c47f-ecc2",
+                "value": 0
+              },
+              {
+                "name": "Rogue Trader Detachment",
+                "typeId": "8b1f-4291-0bba-4da0",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "comment": "Not available when the Primary Detachment is Questoris Familia or Legio Custodes",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "fd9b-d04e-362d-8e5d",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "acc1-f897-a117-9b4a",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Rogue Trader Detachment",
+                "id": "f971-7829-17cb-41be",
+                "hidden": false,
+                "typeId": "7c4f-ca47-b489-3125",
+                "typeName": "Detachment Description",
+                "characteristics": [
+                  {
+                    "name": "Detachment Composition",
+                    "$text": "1 High Command\n3 Command (1 Prime)\n1 Retinue\n2 Transport\nHigh Command must be a Rogue Trader Primus.\nOther slots may be filled by Rogue Trader Lineage units or by units from another Army List using Imperial Warrant.\nIf this Detachment is not the Primary Detachment, no unit in it may be of the same Faction as the Primary Detachment.\nWhen taken as an additional Detachment, its units' points are not included in the Allied Detachment points total. It cannot be taken when the Primary Detachment is from the Questoris Familia or the Legio Custodes Army List.",
                     "typeId": "ec3f-877b-f887-18b2"
                   }
                 ]

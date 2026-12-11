@@ -1426,6 +1426,13 @@
         "hidden": false,
         "page": 43,
         "publicationId": "735e-b5bd-42dc-4281"
+      },
+      {
+        "name": "Imperial Warrant",
+        "id": "97ab-bc15-dc5e-4519",
+        "description": "For many Rogue Traders, the Imperial Warrants they are granted are passed down through the generations of their family, and sometimes divided among their heirs to form byzantine dynasties of power and wealth. The prestige of such dynasties attracts warriors from across the galaxy to assist in their endeavours, either as hired hands, or working towards a common goal.\n\nThis Special Rule allows the Controlling Player to include Units from other Factions in Rogue Trader Detachments.\n\nIf an Army includes one or more Models with this Special Rule, then it may select Warrants from the options shown below. For each Rogue Trader Scion included in the Army a single Warrant may be selected, while for each Rogue Trader Primus two Warrants may be selected.\n\nFor each Warrant that is selected, a single, additional Auxiliary Detachment may be added to the Army. Note that this is in addition to the single Auxiliary or Apex Detachment that may be added to the Army when a Rogue Trader Primus is selected. These Detachments can only be filled with Units that have either the Rogue Trader Trait or are from the Army list granted by the Warrant selected for that Rogue Trader.",
+        "hidden": false,
+        "page": 47
       }
     ],
     "sharedSelectionEntries": [

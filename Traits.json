@@ -772,6 +772,20 @@
             "typeId": "d5eb-0b8b-0f26-6233"
           }
         ]
+      },
+      {
+        "name": "Rogue Trader",
+        "id": "078b-09d6-8cd3-40c7",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Traits",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Any Model with the Rogue Trader Trait may join a Unit that includes Models with other Faction Traits without incurring the penalties of the Rules found on page 181 of the Age of Darkness Rulebook. Furthermore, Models with the Rogue Trader Trait may Embark on any friendly Transport Model, regardless of the Faction Trait of the Transport Model.",
+            "typeId": "d5eb-0b8b-0f26-6233"
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
