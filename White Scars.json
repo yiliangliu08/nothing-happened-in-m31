@@ -49,6 +49,13 @@
         "id": "4936-3c5c-ca97-f56f",
         "targetId": "1b2d-2038-39a7-f387",
         "type": "catalogue"
+      },
+      {
+        "name": "Rogue Trader",
+        "id": "7294-a509-5258-44fc",
+        "targetId": "cc8c-121a-23fc-4aec",
+        "type": "catalogue",
+        "importRootEntries": true
       }
     ],
     "entryLinks": [

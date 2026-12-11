@@ -57,21 +57,74 @@
     "entryLinks": [
       {
         "name": "Rogue Trader Scion",
-        "id": "3e8f-f19d-3c0b-463c",
-        "hidden": false,
+        "id": "621d-4c62-a919-47dc",
+        "hidden": true,
         "import": true,
         "targetId": "f8f9-c5e5-fb5d-4e9d",
         "type": "selectionEntry",
         "categoryLinks": [
           {
             "name": "Command",
-            "id": "665b-7076-a37e-4ec8",
+            "id": "7870-cf04-26b4-484c",
+            "hidden": false,
             "primary": true,
-            "targetId": "6dbf-654a-f06f-2d69",
-            "categoryLinks": []
+            "targetId": "6dbf-654a-f06f-2d69"
           }
         ],
         "modifiers": [
+          {
+            "comment": "Visible in a Rogue Trader detachment",
+            "field": "hidden",
+            "type": "set",
+            "value": false,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f541-ba31-5e0c-4699",
+                    "field": "forces",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": []
+                  },
+                  {
+                    "childId": "f541-ba31-5e0c-4699",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": [],
+                    "includeChildSelections": false
+                  },
+                  {
+                    "childId": "8e4e-fc45-0530-48a0",
+                    "field": "forces",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": []
+                  },
+                  {
+                    "childId": "8e4e-fc45-0530-48a0",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": [],
+                    "includeChildSelections": false
+                  }
+                ],
+                "categoryLinks": []
+              }
+            ],
+            "categoryLinks": []
+          },
           {
             "comment": "A Rogue Trader Primus fills a High Command slot",
             "field": "category",
@@ -94,18 +147,176 @@
         ]
       },
       {
+        "name": "Rogue Trader Primus",
+        "id": "9b72-0d8c-a4aa-4e7c",
+        "hidden": true,
+        "import": true,
+        "targetId": "f8f9-c5e5-fb5d-4e9d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "High Command - Rogue Trader Primus only",
+            "id": "a9fc-b4d2-b4d5-4976",
+            "hidden": false,
+            "primary": true,
+            "targetId": "2340-07f2-e282-4168"
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Visible in a Rogue Trader detachment",
+            "field": "hidden",
+            "type": "set",
+            "value": false,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f541-ba31-5e0c-4699",
+                    "field": "forces",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": []
+                  },
+                  {
+                    "childId": "f541-ba31-5e0c-4699",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": [],
+                    "includeChildSelections": false
+                  },
+                  {
+                    "childId": "8e4e-fc45-0530-48a0",
+                    "field": "forces",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": []
+                  },
+                  {
+                    "childId": "8e4e-fc45-0530-48a0",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": [],
+                    "includeChildSelections": false
+                  }
+                ],
+                "categoryLinks": []
+              }
+            ],
+            "categoryLinks": []
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Rogue Trader Primus",
+            "id": "8666-56a3-ad8c-47b9",
+            "hidden": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "61d2-4937-3aba-4279",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1,
+                "includeChildSelections": false,
+                "categoryLinks": []
+              },
+              {
+                "id": "3461-a2a7-be9a-4f25",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1,
+                "includeChildSelections": false,
+                "categoryLinks": []
+              }
+            ],
+            "categoryLinks": []
+          }
+        ]
+      },
+      {
         "name": "Rogue Trader Entourage",
-        "id": "6868-44e6-3a2c-4910",
-        "hidden": false,
+        "id": "014f-76d4-29fe-427e",
+        "hidden": true,
         "import": true,
         "targetId": "d585-5f6f-9e4b-496f",
         "type": "selectionEntry",
         "categoryLinks": [
           {
             "name": "Retinue",
-            "id": "2d9e-e557-5cab-4cc3",
+            "id": "96a5-635f-fb84-4f43",
+            "hidden": false,
             "primary": true,
-            "targetId": "a38e-50ff-310f-f19e",
+            "targetId": "a38e-50ff-310f-f19e"
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Visible in a Rogue Trader detachment",
+            "field": "hidden",
+            "type": "set",
+            "value": false,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f541-ba31-5e0c-4699",
+                    "field": "forces",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": []
+                  },
+                  {
+                    "childId": "f541-ba31-5e0c-4699",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": [],
+                    "includeChildSelections": false
+                  },
+                  {
+                    "childId": "8e4e-fc45-0530-48a0",
+                    "field": "forces",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": []
+                  },
+                  {
+                    "childId": "8e4e-fc45-0530-48a0",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1,
+                    "categoryLinks": [],
+                    "includeChildSelections": false
+                  }
+                ],
+                "categoryLinks": []
+              }
+            ],
             "categoryLinks": []
           }
         ]
@@ -1303,6 +1514,26 @@
                 "id": "4d9b-fe4d-4a37-4ff8",
                 "comment": "Any number of items from the Rogue Trader Wargear list or Rogue Trader Special Weapons list. Those lists are not on the supplied pages.",
                 "hidden": true,
+                "categoryLinks": []
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "d5ba-9f44-419f-42d5",
+                "type": "set",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "8666-56a3-ad8c-47b9",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1,
+                    "categoryLinks": []
+                  }
+                ],
                 "categoryLinks": []
               }
             ]
